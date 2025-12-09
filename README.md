@@ -1,20 +1,7 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
-
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/drive/1D-SnYDEMBT9AEER3KMuqETauVAxgK_qj
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Head Tags: Validate the presence of <head> tags with necessary components.
+User Interface: Confirm that the layout, colors, and fonts align with the Figma design.
+Sections: Verify creation of three sections with assigned class names.
+Anchor Tags: Ensure correct functioning of "Read More" and "More Images" links.
+Images: Include an image of a Beagle dog.
+Ordered List: Create a trivia section as an ordered list with proper formatting.
+Repo and Hosting: Establish a GitHub repository and deploy the project. You can view a sample project here.
